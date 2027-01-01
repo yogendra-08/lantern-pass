@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lantern Pass</title>
+<style>body{margin:0;overflow:hidden;background:#182338;color:#fff4df;font:16px Georgia,serif;touch-action:none}canvas{display:block}
+#hud,#menu,#touch{position:fixed}#hud{inset:16px;display:flex;justify-content:space-between;align-items:start;pointer-events:none;text-shadow:0 1px 5px #000;font-size:20px}#spd{position:fixed;right:24px;bottom:20px;font-size:56px}
+#menu{inset:0;display:grid;place-content:center;text-align:center;background:#111c30aa;padding:20px}h1{font-size:clamp(40px,8vw,84px);margin:0}button{font:inherit;padding:12px 28px;border:0;border-radius:4px;background:#ffc36b;color:#1a1420;cursor:pointer}
+#touch{bottom:12px;left:12px;display:none;gap:8px}#touch button{opacity:.7;padding:20px}@media(pointer:coarse){#touch{display:flex}#spd{bottom:100px}}</style>
+<div id="hud"><div id="l"></div><div id="r"></div></div><div id="spd"></div>
+<div id="menu"><div><h1>Lantern Pass</h1><p id="msg">Drive from the lake to the lighthouse before dusk runs out.<br>Gather lanterns, pass the gates for more time, avoid traffic.</p><button id="go">Start driving</button><p><label>Car colour <input type="color" id="col" value="#b51f2e"></label></p><small>WASD / arrows drive · Space handbrake · C camera · Esc pause · R restart · M mute</small></div></div>
+<div id="touch"><button data-k="a">◀</button><button data-k="d">▶</button><button data-k="s">Brake</button><button data-k="w">Gas</button><button data-k="p">❚❚</button></div>
+<script type="module" src="/src/main.js"></script>
